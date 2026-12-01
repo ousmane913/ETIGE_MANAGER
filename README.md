@@ -69,6 +69,10 @@ npm run dev
 
 Ouvrez ensuite `http://127.0.0.1:8000/`.
 
+## Compte administrateur en production
+
+Render génère `DJANGO_SUPERUSER_PASSWORD` lors du déploiement. La commande de pré-déploiement crée le compte administrateur si nécessaire et remplace l’ancien mot de passe fixe `admin` s’il est encore présent. La page de connexion ne crée ni ne modifie les comptes. Pour le premier accès, consultez la variable générée dans l’environnement Render du service `etige-manager`.
+
 ## Évolutions recommandées
 
 - Versions de devis / avenants (plusieurs devis par projet).

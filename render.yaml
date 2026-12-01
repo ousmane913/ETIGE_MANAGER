@@ -24,10 +24,11 @@ services:
       - key: DJANGO_SUPERUSER_EMAIL
         value: admin@etige.ci
       - key: DJANGO_SUPERUSER_PASSWORD
-        value: admin
+        generateValue: true
 
 databases:
   - name: etige-manager-db
-    plan: free
+    plan: 0.1c-256mb
     databaseName: etige_manager
     user: etige_db_user
+    diskSizeGB: 1
